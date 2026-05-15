@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prénom Nom — Portfolio</title>
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <style>
+
+    
+    :root {
+      --bg:      #ffffff;  
+      --text:    #1a1a1a;   
+      --muted:   #666666;  
+      --accent:  #2563eb;   
+      --border:  #e5e5e5;   
+      --font:    'Inter', sans-serif;
+    }
+
+
+   
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+
+   
+    #body {
+      background-color: #0f172a;
+      height: 1OOvh;
+      background: radial-gradient(circle at top left, rgba(139, 92, 246, 0, 3), transparent 30%) , 
+      radial-gradient(circle at bottom right, rgba(59, 130, 246,0,3), transparent 30%), #0f172a;
+      justify-content: center;
+      color:#e5e5e5;
+      font-family: var(--font);
+      font-size: 16px;
+      line-height: 1.6;
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+    }
+
+    
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+
+    
+    .container {
+      width: 90%;
+      color: white;
+      max-width: 1200px;
+      margin: auto;
+      padding: 0 26px;
+    }
+
+
+    
+    nav {
+      padding: 24px 0;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 64px;
+    }
+
+    nav .container {
+      display: flex;                    
+      justify-content: space-between; 
+      align-items: center; 
+      color: white;           
+    }
+
+    .nav-name {
+      font-weight: 700;
+      font-size: 1rem;
+      border: 4px solid #7b00ff;
+      box-shadow: 0 0 25px #7b00ff;
+      border-radius: 19%;
+      object-fit: cover;
+    }
+
+    
+    .nav-links {
+      list-style: none;  
+      display: flex;
+      gap: 24px;         
+    }
+
+    .nav-links a {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+
+    
+    section {
+      margin-bottom: 64px;
+    }
+
+
+    
+    h1 {
+      font-size: 2rem;     
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 16px;
+      color: white;
+    }
+
+    h2 {
+      font-size: 1.25rem;  
+      font-weight: 700;
+      margin-bottom: 24px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--accent);
+      color: #ffffff; 
+    }
+
+    h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+      color: #ffffff;
+    }
+
+    p {
+      color:#cbd5e1;
+      margin-bottom: 12px;
+    }
+
+
+   
+    #hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      grap:60px
+      padding 64px 0 48px;
+      background: linear-gradient(
+        135deg,
+        #111827,
+        #1e1b4b,
+        #112e81
+      );
+    }
+
+   
+    .hero-role {
+      font-size: 1rem;
+      color: var(--accent);
+      font-weight: 500;
+      margin-bottom: 16px;
+    }
+
+    
+    .hero-links {
+      display: flex;
+      gap: 12px;
+      margin-top: 24px;
+      flex-wrap: wrap; 
+    }
+
+    
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: opacity 0.2s; 
+    }
+
+    .btn:hover {
+      opacity: 0.85;
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      background:#af26ff8e;
+      color: #ffffff;
+      border-radius: 30px;
+      border: none;
+      cursor: pointer;
+      padding: 12px 25px;
+    }
+    button:hover{
+      background: #7b00ff;
+      transform: scale(1.05);
+    }
+
+    .btn-secondary {
+      background:#af26ff8e;
+      color: #ffffff;
+      border-radius: 30px;
+      border: none;
+      cursor: pointer;
+      padding: 12px 25px;
+    }
+    button:hover{
+      background: #7b00ff;
+      transform: scale(1.05);
+    }
+
+
+   
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px; 
+      list-style: none;
+    }
+
+    .skill-tag {
+      background-color: #f0f4ff;  
+      color: var(--accent);
+      border: 1px solid #c7d7ff;
+      padding: 4px 12px;
+      border-radius: 100px;       
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+
+
+   
+    .projects-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .project-card {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px 24px;
+      transition: border-color 0.2s;
+    }
+
+    .project-card:hover {
+      border-color: var(--accent); 
+    }
+
+    
+    .project-tags {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+
+    .project-tag {
+      font-size: 0.75rem;
+      color: var(--muted);
+      background: var(--border);
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+
+    
+    .project-link {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+
+    
+    .contact-links {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .contact-item {
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .contact-item a {
+      font-weight: 500;
+    }
+
+
+    
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0;
+      margin-top: 64px;
+      text-align: center;
+    }
+
+    footer p {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin: 0;
+    }
+    #image{
+    width: 220px;
+    left: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #8b5cf6;
+    box-shadow: 0 0 25px #8b5cf6;
+    }
+
+    @keyframes saut{
+      from{
+        top: 0px;
+      }
+      to{top: -50px;
+      }
+    }
+
+
+    
+    @media (max-width: 600px) {
+
+      
+      h1 {
+        font-size: 1.6rem;
+      }
+
+      
+      nav .container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+      }
+
+      
+      .hero {
+       width: 90%;
+       max: width 1100px; 
+       height: 500px; 
+
+       border: radius 20px; 
+       
+       justify-content:space-between ;
+       align-items: center;
+       padding: 50px;
+       position: relative;
+       overflow: hidden;
+       background: linear-gradient(
+        135deg,
+        #2b0a52,
+        #12002f,
+        #031a52
+       );
+      }
+      .hero::after{
+        content: "";
+        position: absolute;
+
+        width: 400px;
+        height: 400px;
+        background: radial-gradient(
+          circle,
+          rgba(0,140,255,0,5),
+          transparent 70%
+        );
+        bottom: -100px;
+        right: -1OOpx;
+        filter: blur(50px);
+      }
+      .hero::before{
+        content: "";
+        position: absolute;
+        width: 500px;
+        height: 500px;
+        background: radial-gradient(
+          circle,
+          rgba(174,0,255,0.6),
+          transparent 70%
+        );
+        top: -100;
+        left: -100;
+        filter: blur(400px);
+      }
+
+    }
+    #python{
+      text-align: center;
+    }
+    #presentation1{
+      color: mediumorchid;
+    }
+    #about{
+      text-align: center;
+    }
+
+  </style>
+</head>
+
+<body id="body">
+
+  
+  <nav>
+    <div class="container">
+      <span class="nav-name">G.C.L</span>
+      <ul class="nav-links">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#skills">Compétences</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <div>
+    <span>
+      <img id="image" src="Snapchat-35771173.jpg" width="150px" height="300px" alt="">
+    </span>
+  </div>
+
+
+ 
+  <section class="hero">
+    <div class="container" style="color: white;">
+
+      
+      <h1 id="presentation1">Bonjour, je suis<br />Ghistévy Carolle LIMETE</h1>
+
+     
+      <p class="hero-role">Étudiant en informatique · Développeur web débutant</p>
+
+      
+      <p>
+        Je suis en première année d'informatique de gestion et j'apprends le développement web, le réseau et la programmation.
+        Ce portfolio montre mes premiers projets et mes compétences durant mon parcour.
+      </p>
+
+      
+      <div class="hero-links">
+        <a href="#projects" class="btn-primary">Voir mes projets</a>
+        <a href="#contact" class="btn btn-secondary">Me contacter</a>
+      </div>
+
+    </div>
+  </section>
+
+
+ 
+  <section id="about">
+    <div class="container">
+      <h2>À propos</h2>
+
+      <p>
+        Étudiant en première année d'informatique, je me passionne pour le développement
+        web et la programmation en général. J'apprends HTML, CSS, JavaScript, Python et Java.
+        Et etant un domaine polyvalent, il peut s'adapter ailleurs.
+      </p>
+
+      <p>
+        En dehors des études, je Passe  du temps en famille et je fais des recherches pour compléter mes cours. Je fais partie d'un
+        collectif de quatre développeurs avec qui je travaille sur des projets réels.
+      </p>
+
+      <p>
+        Mon objectif est de [ce que tu veux faire / devenir] en continuant à pratiquer
+        et à construire des projets concrets.
+      </p>
+
+    </div>
+  </section>
+
+
+  
+  <section id="skills">
+    <div class="container">
+      <h2>Compétences</h2>
+
+      <ul class="skills-list">
+        <li class="skill-tag">HTML</li>
+        <li class="skill-tag">CSS</li>
+        <li class="skill-tag">JavaScript</li>
+        <li class="skill-tag">Python</li>
+        <li class="skill-tag">Java</li>
+        
+        
+      </ul>
+
+    </div>
+  </section>
+
+
+  
+  <section id="projects">
+    <div class="container">
+      <h2>Projets</h2>
+
+      <div class="projects-list">
+
+        
+        <div class="project-card">
+          <h3>Gestion D'inscription</h3>
+          <p>Description courte : Il s'agit d'une page danslequel le visiteur peut s'inscrire, en faisant ce projet j'ai appris à mettre un formulaire derrière un bouton</p>
+          <div class="project-tags">
+            <span class="project-tag">HTML</span>
+            <span class="project-tag">CSS</span>
+            <span class="project-tag">JS</span>
+          </div>
+          <a href="../HTML_Learning/DEV_2/crome.html">→ Voir le projet</a>
+        </div>
+
+        
+        <div class="project-card">
+          <h3>Facturation</h3>
+          <p>Description courte : ce projet permet de saisir les données des produits dont la quantité, le prix et le nombre. <br> Ensuite de calculer le total, le MHT, la TVA, et le montantTTC. Le bénéfice de ce travail à été de savoir manipuler les entrées.</p>
+          <div class="project-tags">
+            <span class="project-tag">Python</span>
+          </div>
+          <a id="python" href="projet.html">code source</a>
+        </div>
+
+      
+        <div class="project-card">
+          <h3>Projet en cours : Bullettin de note</h3>
+          <p>Ce projet est en cours de développement. À venir bientôt.</p>
+          <div class="project-tags">
+            <span class="project-tag">En cours</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  
+  <section id="contact">
+    <div class="container">
+      <h2>Contact</h2>
+
+      <p>Tu as un projet ou une question ? N'hésite pas à me contacter.</p>
+
+      <div class="contact-links">
+        <span class="contact-item">
+          ✉️ Email : <a href="mailto:ghistevy@gmail.com">ghistevy@gmail.com</a>
+        </span>
+        <span class="contact-item">
+          🐙 GitHub : <a href="https://github.com/ghistevy" target="_blank">github.com/ghistevy</a>
+        </span>
+       
+
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Ghistévy Carolle LIMETE — Fait avec HTML & CSS</p>
+    </div>
+  </footer>
+
+</body>
+</html>

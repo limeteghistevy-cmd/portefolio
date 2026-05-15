@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> PRIMAIRE </title>
+    <style>
+        body{
+     background-color: #122566;
+     height: 1OOvh;
+      background-position: letter-spacing 1px;
+     background: radial-gradient(circle at top left, rgba(139, 92, 246, 0, 3), transparent 30%) , 
+      radial-gradient(circle at bottom right, rgba(59, 130, 246,0,3), transparent 30%), #0f172a;
+     text-align: center;
+     justify-content: center;
+      color:#e5e5e5;
+     font-family: var(--font);
+     text-align: center;
+     font-family: var(--font);
+      font-size: 15px;
+      line-height: 1.6;
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+}
+#form1{
+    display: none;
+    border: 5px;
+    color: blue;
+}
+#button1{
+    color: blue;
+    text-decoration: rgba(184, 95, 11, 0.986);
+    text-align: center;
+     border-radius: 20%;
+     box-shadow: 0 0 25px;
+    cursor: pointer;
+    background: #1aa1133e;
+    border: none;
+    padding: 20px 30px;
+
+}
+
+#form2{
+    display: none;
+    border: 5px;
+    color: blue;
+}
+#button2{
+    color: blue;
+    text-decoration: rgba(184, 95, 11, 0.986);
+    text-align: center;
+     border-radius: 20%;
+     box-shadow: 0 0 25px;
+    cursor: pointer;
+    background: #1aa1133e;
+    border: none;
+    padding: 20px 30px;
+
+}
+
+#form3{
+    display: none;
+    border: 5px;
+    color: blue;
+}
+#button3{
+    color: blue;
+    text-decoration: rgba(184, 95, 11, 0.986);
+    text-align: center;
+     border-radius: 20%;
+     box-shadow: 0 0 25px;
+    cursor: pointer;
+    background: #1aa1133e;
+    border: none;
+    padding: 20px 30px;
+
+}
+#page1{
+    color:darkgreen;
+    border-radius: 20%;
+     box-shadow: 0 0 25px;
+    cursor: pointer;
+    background: #1aa1133e;
+    border: none;
+    padding: 20px 30px;
+
+    
+}
+    </style>
+</head>
+<body>
+    
+    <h1 id="page1">***  Niveau Primaire  ***</h1>
+    <hr>
+    <h3>Niveau CP </h3>
+     <button id="button1", form1= input type="texte" name="INSCRIPTION" value="5px"> insersion au niveau CP </button>
+    
+    <div id="form1" style="display: none;">
+        <form>
+            <label> Nom :</label>
+            <input type="text" ><br><br>
+
+            <label> prenom :</label>
+            <input type="text" ><br><br>
+
+            <label> classe:</label>
+            <input type="text"><br><br>
+
+            <label> Adresse :</label>
+            <input type="text"><br><br>
+             
+            <button type="submit"> enregistrer</button>
+
+        </form>
+    </div>
+     
+
+    <h3>Niveau CE </h3>
+     <button id="button2", form2= input type="texte" name="INSCRIPTION" value="5px"> insersion au niveau CE </button>
+    <br>
+    <div id="form2" style="display: none;">
+        <form>
+            <label> Nom :</label>
+            <input type="text" ><br><br>
+
+            <label> prenom :</label>
+            <input type="text" ><br><br>
+
+            <label> classe:</label>
+            <input type="text"><br><br>
+
+            <label> Adresse :</label>
+            <input type="text"><br><br>
+             
+            <button type="submit"> enregistrer</button>
+
+        </form>
+    </div>
+
+    <h3>Niveau CM </h3>
+     <button id="button3", form3= input type="texte" name="INSCRIPTION" value="5px"> insersion au niveau CM </button>
+    <br>
+    <div id="form3" style="display: none;">
+        <form>
+            <label> Nom :</label>
+            <input type="text" ><br><br>
+
+            <label> prenom :</label>
+            <input type="text" ><br><br>
+
+            <label> classe:</label>
+            <input type="text"><br><br>
+
+            <label> Adresse :</label>
+            <input type="text"><br><br>
+             
+            <button type="submit"> enregistrer</button>
+
+        </form>
+    </div>
+
+    <script>
+          
+          let form1 = document.getElementById("form1");
+            button1.addEventListener("click",function(){
+                  if(form1.style.display === "none"){
+                    form1.style.display = "block";
+                  } else{
+                     form1.style.display = "none";
+                  }
+    });
+
+         let form2 = document.getElementById("form2");
+            button2.addEventListener("click",function(){
+                  if(form2.style.display === "none"){
+                    form2.style.display = "block";
+                  } else{
+                     form2.style.display = "none";
+                  }
+    });
+
+    let form3 = document.getElementById("form3");
+            button3.addEventListener("click",function(){
+                  if(form3.style.display === "none"){
+                    form3.style.display = "block";
+                  } else{
+                     form3.style.display = "none";
+                  }
+    });
+             
+    </script>
+    <hr>
+
+
+    
+
+</body>
+</html>
